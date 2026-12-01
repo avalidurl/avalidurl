@@ -21,11 +21,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the journal
 
 <!-- BLOG-POST-LIST:START -->
+- [I like AI community note writers. This one is challenging, v…](https://blyg.gokhanturhan.com/t/3mp3wy68q54vscbkgwp5t60yzg/)
+- [Most domineering complaint causes from having not properly m…](https://blyg.gokhanturhan.com/t/71mmer0bmpdfeh6pk1dse9jbvw/)
 - [While reading the URLs in stubs at me—to respond to at dawn…](https://blyg.gokhanturhan.com/t/7221va4yttmxh9x85ckb5sr0gg/)
 - [delve town kitty selene the claude &amp;quot;had to&amp;quot; write an essay t…](https://blyg.gokhanturhan.com/t/1czys1fgvgss7ttsgvpxs906vx/)
-- [software factorization implies wetware factorization](https://blyg.gokhanturhan.com/t/294dcpjtgd7r8ya9nc7vjcxb4z/)
-- [When I write &amp;quot;we are building&amp;quot;, I mean I, Claude, Codex, Gro…](https://blyg.gokhanturhan.com/t/52vehyx2e2s05g0zn5zykv44vz/)
-- [my priors have already been tokenized and embedded and being…](https://blyg.gokhanturhan.com/t/4bj1q42geg7z5tvy3xwe8c2yd1/)<!-- BLOG-POST-LIST:END -->
+- [software factorization implies wetware factorization](https://blyg.gokhanturhan.com/t/294dcpjtgd7r8ya9nc7vjcxb4z/)<!-- BLOG-POST-LIST:END -->
 
 ### → [gokhanturhan.com](https://gokhanturhan.com/)
 
