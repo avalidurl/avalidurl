@@ -21,11 +21,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the journal
 
 <!-- BLOG-POST-LIST:START -->
-- [I like AI community note writers. This one is challenging, v…](https://blyg.gokhanturhan.com/t/3mp3wy68q54vscbkgwp5t60yzg/)
-- [Most domineering complaint causes from having not properly m…](https://blyg.gokhanturhan.com/t/71mmer0bmpdfeh6pk1dse9jbvw/)
-- [While reading the URLs in stubs at me—to respond to at dawn…](https://blyg.gokhanturhan.com/t/7221va4yttmxh9x85ckb5sr0gg/)
-- [delve town kitty selene the claude &amp;quot;had to&amp;quot; write an essay t…](https://blyg.gokhanturhan.com/t/1czys1fgvgss7ttsgvpxs906vx/)
-- [software factorization implies wetware factorization](https://blyg.gokhanturhan.com/t/294dcpjtgd7r8ya9nc7vjcxb4z/)<!-- BLOG-POST-LIST:END -->
+- [Many safety proposals and experiments will fail in the proce…](https://blyg.gokhanturhan.com/t/2sv8qjmtnz5c2jd6ff7d5xh5v7/)
+- [All day read devs across Grok &lpar;Build, Cursor, xDev, XSI&rpar;, Om…](https://blyg.gokhanturhan.com/f/2js0ccnn5p2w5q5szj4et7hca1/)
+- [You think male welfare at interstellar voyages is not a fund…](https://blyg.gokhanturhan.com/t/59apk42ey4fm4zyqhjmw2z7pms/)
+- [Do any SAFE agreements, or whatever you call them, or anythi…](https://blyg.gokhanturhan.com/t/128f5cp182xj4vz81gbyqmseey/)
+- [I like AI community note writers. This one is challenging, v…](https://blyg.gokhanturhan.com/t/3mp3wy68q54vscbkgwp5t60yzg/)<!-- BLOG-POST-LIST:END -->
 
 ### → [gokhanturhan.com](https://gokhanturhan.com/)
 
