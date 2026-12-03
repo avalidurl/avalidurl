@@ -21,11 +21,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the journal
 
 <!-- BLOG-POST-LIST:START -->
-- [Many safety proposals and experiments will fail in the proce…](https://blyg.gokhanturhan.com/t/2sv8qjmtnz5c2jd6ff7d5xh5v7/)
-- [All day read devs across Grok &lpar;Build, Cursor, xDev, XSI&rpar;, Om…](https://blyg.gokhanturhan.com/f/2js0ccnn5p2w5q5szj4et7hca1/)
-- [You think male welfare at interstellar voyages is not a fund…](https://blyg.gokhanturhan.com/t/59apk42ey4fm4zyqhjmw2z7pms/)
-- [Do any SAFE agreements, or whatever you call them, or anythi…](https://blyg.gokhanturhan.com/t/128f5cp182xj4vz81gbyqmseey/)
-- [I like AI community note writers. This one is challenging, v…](https://blyg.gokhanturhan.com/t/3mp3wy68q54vscbkgwp5t60yzg/)<!-- BLOG-POST-LIST:END -->
+- [I took the Paradigm&#39;s AI Compass test: https://www.paradigm.…](https://blyg.gokhanturhan.com/t/47s90w6v3x2y99bfmzsn5pcxx0/)
+- [note to &amp;quot;the&amp;quot; self: make sure to stub in well-versed frames…](https://blyg.gokhanturhan.com/t/7hegz1wvemttsn4eh9vgxvdqy0/)
+- [“to word well” There was a curated exhibit around video game…](https://blyg.gokhanturhan.com/t/1j2pp9d3zeqd0f1jpeg7h8d5he/)
+- [Hence, I have the urge-/age-cy to transcend to mold the mean…](https://blyg.gokhanturhan.com/t/5t3993e5edkyab716xq3gp6x7m/)
+- [Any &amp;quot;abliterator&amp;quot; / &amp;quot;obliterator&amp;quot; who are not easily melting…](https://blyg.gokhanturhan.com/t/3ght990864625241b2dcgdapqz/)<!-- BLOG-POST-LIST:END -->
 
 ### → [gokhanturhan.com](https://gokhanturhan.com/)
 
