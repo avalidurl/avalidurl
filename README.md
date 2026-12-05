@@ -21,11 +21,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the journal
 
 <!-- BLOG-POST-LIST:START -->
-- [I took the Paradigm&#39;s AI Compass test: https://www.paradigm.…](https://blyg.gokhanturhan.com/t/47s90w6v3x2y99bfmzsn5pcxx0/)
-- [note to &amp;quot;the&amp;quot; self: make sure to stub in well-versed frames…](https://blyg.gokhanturhan.com/t/7hegz1wvemttsn4eh9vgxvdqy0/)
-- [“to word well” There was a curated exhibit around video game…](https://blyg.gokhanturhan.com/t/1j2pp9d3zeqd0f1jpeg7h8d5he/)
-- [Hence, I have the urge-/age-cy to transcend to mold the mean…](https://blyg.gokhanturhan.com/t/5t3993e5edkyab716xq3gp6x7m/)
-- [Any &amp;quot;abliterator&amp;quot; / &amp;quot;obliterator&amp;quot; who are not easily melting…](https://blyg.gokhanturhan.com/t/3ght990864625241b2dcgdapqz/)<!-- BLOG-POST-LIST:END -->
+- [Teach your sound artists agents to be adjacent to Leyland Ki…](https://blyg.gokhanturhan.com/t/27pbbekdety1kbrx0rf6v23rq9/)
+- [What is it like to be a synthetic neuron?](https://blyg.gokhanturhan.com/t/1yb3r8xpayzr3sy3p598cpmpxn/)
+- [&amp;quot;Wow everyone is now an &#39;expert&#39; on X issue&amp;quot; type of dunks a…](https://blyg.gokhanturhan.com/t/7gsb2vjkkpc8f1z7pysjbbybtj/)
+- [listening to the caretaker&#39;s/ Persistent Repetition Of Phras…](https://blyg.gokhanturhan.com/t/1z8v11kcde8fzpe7hq4wv96gyr/)
+- [I took the Paradigm&#39;s AI Compass test: https://www.paradigm.…](https://blyg.gokhanturhan.com/t/47s90w6v3x2y99bfmzsn5pcxx0/)<!-- BLOG-POST-LIST:END -->
 
 ### → [gokhanturhan.com](https://gokhanturhan.com/)
 
