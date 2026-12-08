@@ -21,11 +21,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the journal
 
 <!-- BLOG-POST-LIST:START -->
+- [On Post-Agentic Creative Economy of Ownership 1](https://gokhanturhan.com/journal/undefined/)
 - [&amp;quot;Super Intelligent Dance Music&amp;quot; aka Aphex Chudwin Reading Co…](https://blyg.gokhanturhan.com/t/1t9a1aq88ff73n3wrpwkyc90fh/)
 - [&amp;quot;Airdrops&amp;quot;? Yes airdrop me frontier lab Ultra subscription c…](https://blyg.gokhanturhan.com/t/48sj856f4x128v6bpq6avts2ag/)
 - [Preaching to the [Boring] Perverted a poem in 2 days listeni…](https://blyg.gokhanturhan.com/t/6p5ct4bjea76bg8vg8cndk19b8/)
-- [I think some of you in the cryptographically self-securing s…](https://blyg.gokhanturhan.com/t/3617n9xtc7hdtjxemqwh3x22m9/)
-- [Teach your sound artists agents to be adjacent to Leyland Ki…](https://blyg.gokhanturhan.com/t/27pbbekdety1kbrx0rf6v23rq9/)<!-- BLOG-POST-LIST:END -->
+- [I think some of you in the cryptographically self-securing s…](https://blyg.gokhanturhan.com/t/3617n9xtc7hdtjxemqwh3x22m9/)<!-- BLOG-POST-LIST:END -->
 
 ### → [gokhanturhan.com](https://gokhanturhan.com/)
 
