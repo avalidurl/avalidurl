@@ -30,11 +30,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the Blyg
 
 <!-- BLYG-POST-LIST:START -->
-- [Over a few decades, I&#39;ve always though that these experiment…](https://blyg.gokhanturhan.com/t/16cvamj8h8mcfwevkg94jb5mzv/)
-- [I have nothing against Helen Andrews, for I have never tried…](https://blyg.gokhanturhan.com/t/7x1fhqmbkyjwzbmqpvpn1kw1sy/)
-- [Echo Dendril Machina I&#39;ve been cross-posting to X, Farcaster…](https://blyg.gokhanturhan.com/t/0793cazqpnt97regtkqr5m1r56/)
-- [Building a mediocre satellite-compatible min. 14 inch screen…](https://blyg.gokhanturhan.com/t/43v6s8e9v4q07pnbfh3n3ejb84/)
-- [&quot;Super Intelligent Dance Music&quot; aka Aphex Chudwin Reading Co…](https://blyg.gokhanturhan.com/t/1t9a1aq88ff73n3wrpwkyc90fh/)<!-- BLYG-POST-LIST:END -->
+- [The &quot;feed&quot; allows me to go kairotic since, after all, my ver…](https://blyg.gokhanturhan.com/t/73cgmk5t356w1dtzr568b6e67m/)
+- [Surround yourself with the Basilisks you want the change the…](https://blyg.gokhanturhan.com/t/6pjxhd52jx0vhqsg1n41hsrrxy/)
+- [Introducing Good: Anonymous Notes on Farcaster for Anyone Tr…](https://blyg.gokhanturhan.com/t/6pdjzgknn6mjv8en5yjeer88bn/)
+- [On Effective Funding Mechanisms 1 How do you make the lives…](https://blyg.gokhanturhan.com/t/2534nw565mn5pvmmsqbw6v5rhb/)
+- [Over a few decades, I&#39;ve always though that these experiment…](https://blyg.gokhanturhan.com/t/16cvamj8h8mcfwevkg94jb5mzv/)<!-- BLYG-POST-LIST:END -->
 
 ### → [gokhanturhan.com](https://gokhanturhan.com/)
 
