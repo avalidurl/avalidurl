@@ -30,7 +30,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the Blyg
 
 <!-- BLYG-POST-LIST:START -->
-<!-- BLYG-POST-LIST:END -->
+- [Over a few decades, I&#39;ve always though that these experiment…](https://blyg.gokhanturhan.com/t/16cvamj8h8mcfwevkg94jb5mzv/)
+- [I have nothing against Helen Andrews, for I have never tried…](https://blyg.gokhanturhan.com/t/7x1fhqmbkyjwzbmqpvpn1kw1sy/)
+- [Echo Dendril Machina I&#39;ve been cross-posting to X, Farcaster…](https://blyg.gokhanturhan.com/t/0793cazqpnt97regtkqr5m1r56/)
+- [Building a mediocre satellite-compatible min. 14 inch screen…](https://blyg.gokhanturhan.com/t/43v6s8e9v4q07pnbfh3n3ejb84/)
+- [&quot;Super Intelligent Dance Music&quot; aka Aphex Chudwin Reading Co…](https://blyg.gokhanturhan.com/t/1t9a1aq88ff73n3wrpwkyc90fh/)<!-- BLYG-POST-LIST:END -->
 
 ### → [gokhanturhan.com](https://gokhanturhan.com/)
 
