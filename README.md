@@ -27,6 +27,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 - [Echo Dendril Machina I&#39;ve been cross-posting to X, Farcaster…](https://blyg.gokhanturhan.com/t/0793cazqpnt97regtkqr5m1r56/)
 - [Building a mediocre satellite-compatible min. 14 inch screen…](https://blyg.gokhanturhan.com/t/43v6s8e9v4q07pnbfh3n3ejb84/)<!-- BLOG-POST-LIST:END -->
 
+### Latest from the Blyg
+
+<!-- BLYG-POST-LIST:START -->
+<!-- BLYG-POST-LIST:END -->
+
 ### → [gokhanturhan.com](https://gokhanturhan.com/)
 
 The whole record lives there: products, journal, CV, and every link.

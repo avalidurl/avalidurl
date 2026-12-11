@@ -1,4 +1,4 @@
-name: Latest journal posts
+name: Latest journal and Blyg posts
 on:
   schedule:
     - cron: "0 6 * * *"
@@ -16,5 +16,19 @@ jobs:
           max_post_count: 5
           template: "$newline- [$title]($url)"
           commit_message: "Update latest journal posts"
+          committer_username: "avalidurl"
+          committer_email: "contact@gokhan.vc"
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: "BLYG-POST-LIST"
+          feed_list: "https://blyg.gokhanturhan.com/feed.xml"
+          max_post_count: 5
+          remove_duplicates: "true"
+          item_exec: "post.title = post.title.replace(/\\[/g, '\\\\[').replace(/\\]/g, '\\\\]')"
+          template: "$newline- [$title]($url)"
+          commit_message: "Update latest Blyg posts"
           committer_username: "avalidurl"
           committer_email: "contact@gokhan.vc"
