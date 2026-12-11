@@ -21,11 +21,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the journal
 
 <!-- BLOG-POST-LIST:START -->
+- [On Effective Funding Mechanisms 1](https://gokhanturhan.com/journal/on-effective-funding-mechanisms-1/)
 - [Introducing Good: Anonymous Notes on Farcaster for Anyone](https://gokhanturhan.com/journal/introducing-good-anonymous-notes-on-farcaster/)
 - [Echo Dendril Machina](https://gokhanturhan.com/journal/echo-dendril-machina/)
 - [On Post-Agentic Creative Economy of Ownership 1](https://gokhanturhan.com/journal/on-post-agentic-creative-economy-of-ownership-1/)
-- [Sitcom doomerism and the base under it](https://gokhanturhan.com/journal/sitcom-doomerism-and-the-base-under-it/)
-- [agentic community notes caves](https://gokhanturhan.com/journal/agentic-community-notes-caves/)<!-- BLOG-POST-LIST:END -->
+- [Sitcom doomerism and the base under it](https://gokhanturhan.com/journal/sitcom-doomerism-and-the-base-under-it/)<!-- BLOG-POST-LIST:END -->
 
 ### Latest from the Blyg
 
