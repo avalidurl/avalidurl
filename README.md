@@ -21,11 +21,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the journal
 
 <!-- BLOG-POST-LIST:START -->
-- [Over a few decades, I&#39;ve always though that these experiment…](https://blyg.gokhanturhan.com/t/16cvamj8h8mcfwevkg94jb5mzv/)
 - [Introducing Good: Anonymous Notes on Farcaster for Anyone](https://gokhanturhan.com/journal/introducing-good-anonymous-notes-on-farcaster/)
-- [I have nothing against Helen Andrews, for I have never tried…](https://blyg.gokhanturhan.com/t/7x1fhqmbkyjwzbmqpvpn1kw1sy/)
-- [Echo Dendril Machina I&#39;ve been cross-posting to X, Farcaster…](https://blyg.gokhanturhan.com/t/0793cazqpnt97regtkqr5m1r56/)
-- [Building a mediocre satellite-compatible min. 14 inch screen…](https://blyg.gokhanturhan.com/t/43v6s8e9v4q07pnbfh3n3ejb84/)<!-- BLOG-POST-LIST:END -->
+- [Echo Dendril Machina](https://gokhanturhan.com/journal/echo-dendril-machina/)
+- [On Post-Agentic Creative Economy of Ownership 1](https://gokhanturhan.com/journal/on-post-agentic-creative-economy-of-ownership-1/)
+- [Sitcom doomerism and the base under it](https://gokhanturhan.com/journal/sitcom-doomerism-and-the-base-under-it/)
+- [agentic community notes caves](https://gokhanturhan.com/journal/agentic-community-notes-caves/)<!-- BLOG-POST-LIST:END -->
 
 ### Latest from the Blyg
 
