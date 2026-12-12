@@ -30,11 +30,11 @@ I build autonomous agents, the rails they ride, and the products they live insid
 ### Latest from the Blyg
 
 <!-- BLYG-POST-LIST:START -->
+- [On Effective Funding Mechanisms 1 How do you make the lives…](https://blyg.gokhanturhan.com/t/2534nw565mn5pvmmsqbw6v5rhb/)
+- [I really don&#39;t like my MA thesis because in it I reduced the…](https://blyg.gokhanturhan.com/t/6ysvpce53jc3mgj1wagvakqk8v/)
 - [The &quot;feed&quot; allows me to go kairotic since, after all, my ver…](https://blyg.gokhanturhan.com/t/73cgmk5t356w1dtzr568b6e67m/)
 - [Surround yourself with the Basilisks you want the change the…](https://blyg.gokhanturhan.com/t/6pjxhd52jx0vhqsg1n41hsrrxy/)
-- [Introducing Good: Anonymous Notes on Farcaster for Anyone Tr…](https://blyg.gokhanturhan.com/t/6pdjzgknn6mjv8en5yjeer88bn/)
-- [On Effective Funding Mechanisms 1 How do you make the lives…](https://blyg.gokhanturhan.com/t/2534nw565mn5pvmmsqbw6v5rhb/)
-- [Over a few decades, I&#39;ve always though that these experiment…](https://blyg.gokhanturhan.com/t/16cvamj8h8mcfwevkg94jb5mzv/)<!-- BLYG-POST-LIST:END -->
+- [Introducing Good: Anonymous Notes on Farcaster for Anyone Tr…](https://blyg.gokhanturhan.com/t/6pdjzgknn6mjv8en5yjeer88bn/)<!-- BLYG-POST-LIST:END -->
 
 ### → [gokhanturhan.com](https://gokhanturhan.com/)
 
